@@ -79,7 +79,7 @@ SafeCircle values community input and collaboration:
 ## Additional Resources
 
 - [SafeCircle Website](https://safecircle.tech)
-- [SafeCircle Documentation](./docs/README.md)
+- [SafeCircle Documentation](https://github.com/safecircleia/docs)
 
 ---
 
