@@ -1,44 +1,65 @@
-# SafeCircle Organization
+<div align="center">
 
-Welcome to the official GitHub organization for **SafeCircle** – where innovation meets security in the digital age.
+<a href="https://safecircle.tech">
+  <img src="https://raw.githubusercontent.com/safecircleia/.github/main/profile/banner.png" alt="SafeCircle: Know when it matters. Leave the rest unread." width="100%">
+</a>
 
-## About Us
+### Keeping children safe without reading their messages
 
-**SafeCircle** is dedicated to revolutionizing online safety by harnessing the power of artificial intelligence. Our mission is to protect digital communications by detecting harmful behavior in real time while preserving user privacy. We believe that transparency, ethical data practices, and community-driven development are key to building a safer online ecosystem.
+[Website](https://safecircle.tech) · [Get started](https://app.safecircle.tech) · [Docs](https://docs.safecircle.tech) · [Models](https://huggingface.co/safecircleai) · [Discord](https://discord.gg/y53baqbgzV)
 
-## Our Vision
+</div>
 
-- **Privacy-First:** We ensure that user data remains secure by encrypting information in transit and at rest, and we never sell user data to third parties.
-- **Transparency:** All our projects are fully open-source, with every line of code available on GitHub under permissive licenses that promote collaboration.
-- **Innovation:** Leveraging cutting-edge AI and decentralized blockchain technology, we continuously develop tools that empower users and organizations to safeguard their digital interactions.
-## Getting Involved
+SafeCircle spots grooming, bullying and threats on a child's phone and tells the parent what to do. Detection runs on the phone, and message text never leaves it.
 
-We welcome contributions from developers, designers, and community enthusiasts who share our vision for a safer digital world. Here’s how you can participate:
-- **Explore Our Repositories:** Check out our projects and look for issues labeled as “good first issue” if you're new to the community.
-- **Read Our Guidelines:** Please review our [Contributing Guidelines](../CONTRIBUTING.md) to understand our coding standards and contribution process.
-- **Read Our Design Principles:** Check out our [Design Document](../DESIGN.md) to understand the architectural decisions and principles guiding SafeCircle.
-- **Join the Conversation:** Connect with us on [Discord](https://discord.gg/Ubr6AcAupr) and follow us on [X](https://x.com/safecircleia) to stay updated on new releases and community discussions.
-- **Submit Pull Requests:** We actively review and merge contributions that align with our mission and quality standards.
+## How it works
 
-## Organization Structure
+1. **The child app checks on-screen text** in WhatsApp, Instagram, Telegram, Snapchat and TikTok, on the phone itself, with a built-in keyword scan or our optional Horizon AI model.
+2. **Only a short alert leaves the phone**, and only for medium and high risk: the level, category, reason, confidence, app, child and time.
+3. **The parent reads it** in the Android parent app or the web dashboard, and decides what to do.
 
-SafeCircle is built on a foundation of collaboration. Our team comprises experts in AI, blockchain, cybersecurity, and software development, all committed to maintaining an open, community-driven project.
+The child can see that the app is there. Talk with them about it before you install it. Detection can miss risks and can flag harmless chats, so read the [known limitations](https://docs.safecircle.tech/en/docs/ai/limitations).
 
-## Contact & Socials
+## What we build
 
-- **Website:** [https://safecircle.tech](https://safecircle.tech)
-- **X:** [@safecircleia](https://x.com/safecircleia)
-- **Email:** contact@safecircle.tech
+| Product | What it is | Status |
+|---|---|---|
+| [Child app](https://play.google.com/store/apps/details?id=com.safecircle.child) and [parent app](https://play.google.com/store/apps/details?id=com.safecircle.parents) | Android 7.0 or later | On Google Play |
+| [Dashboard](https://app.safecircle.tech) | Alerts, children and devices, in 9 languages | Live |
+| [Horizon](https://huggingface.co/safecircleai) | Our on-device safety model, used by the child app | Shipped |
+| [AI Playground](https://play.google.com/store/apps/details?id=com.safecircle.aiplayground) | Chat with on-device AI models | On Google Play |
+| [Orbit](https://github.com/safecircleia/orbit) | Open-source Firefox-based browser for families and schools | Beta (Windows, Linux) |
+| SafeCircle Search | Private search with no tracking | Closed beta |
+| [Vigil](https://github.com/safecircleia/vigil) | Small chat-risk classifier, tested only on synthetic chats | Research preview |
+| iOS | No app yet: [join the waitlist](https://safecircle.tech/join-waitlist) | Waitlist |
+
+Free for one child on one device. Families and schools: see [pricing](https://safecircle.tech/pricing).
+
+## Public code
+
+| Repository | Contents |
+|---|---|
+| [orbit](https://github.com/safecircleia/orbit) | The Orbit browser |
+| [orbit-flatpak](https://github.com/safecircleia/orbit-flatpak) | Flatpak packaging for Orbit |
+| [vigil](https://github.com/safecircleia/vigil) | The Vigil classifier and its results |
+| [docs](https://github.com/safecircleia/docs) | Documentation, in English and Spanish |
+
+Model weights are on [Hugging Face](https://huggingface.co/safecircleai). The apps, dashboard and backend are not open source today.
+
+## Who's behind it
+
+SafeCircle is a one-person project built in Spain by its founder, Tomas Palma. It takes part in NVIDIA Inception, AWS Activate, Lambda and CEEIM.
+
+## Get involved
+
+- Read the [contributing guide](https://github.com/safecircleia/.github/blob/main/CONTRIBUTING.md) and [design document](https://github.com/safecircleia/.github/blob/main/DESIGN.md).
+- Chat with the community and testers on [Discord](https://discord.gg/y53baqbgzV).
+- Schools can [request a pilot](https://safecircle.tech/schools/pilot).
+
+## Contact
+
+[contact@safecircle.tech](mailto:contact@safecircle.tech) · [X](https://x.com/safecirclehq) · [Telegram](https://t.me/safecirclehub) · [LinkedIn](https://www.linkedin.com/company/safecircleai/) · [Instagram](https://www.instagram.com/safecircleai/) · [YouTube](https://www.youtube.com/@SafeCircleai)
 
 ## Token
 
 `0x8bef3368af47c29746d13a6f1f3844dd685b90d2`
-
-## License
-
-Each project within the SafeCircle organization is released under a license that promotes open collaboration while protecting our community’s interests. Please refer to the LICENSE file in each repository for detailed licensing information.
-
----
-
-Thank you for visiting the SafeCircle GitHub organization. Together, we can build a more secure digital future. Your contributions, feedback, and passion are what drive us forward!
-
