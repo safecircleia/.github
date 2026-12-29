@@ -73,7 +73,7 @@ When you're ready to submit your changes:
 
 SafeCircle values community input and collaboration:
 - **Early Governance:** Token holders and early contributors can participate in shaping key project decisions. Your input helps direct our roadmap.
-- **Community Forums:** Join our [Discord](https://discord.gg/Ubr6AcAupr) for discussions, questions, and updates.
+- **Community Forums:** Join our [Discord](https://discord.gg/y53baqbgzV) for discussions, questions, and updates.
 - **Feedback:** We welcome feedback on both our code and our overall project direction.
 
 ## Additional Resources
